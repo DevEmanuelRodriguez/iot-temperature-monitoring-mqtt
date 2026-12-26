@@ -58,11 +58,7 @@ python sensor.py
 node-red
 ```
 
-Access dashboard at:
-
-``dashboard``
-http://localhost:1880/ui
-```
+Access the dashboard at: http://localhost:1880/ui
 
 ---
 
